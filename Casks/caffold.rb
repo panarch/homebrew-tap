@@ -1,6 +1,6 @@
 cask "caffold" do
-  version "0.31.0"
-  sha256 "d9ea42279f1499560420e1e47c661a947aab012a903f55cc522ad144fda2f55d"
+  version "0.31.1"
+  sha256 "1f07a1212afa6872dd52ced1067991823fdc9497f68e94e73783c3dc8f49e88e"
 
   url "https://github.com/panarch/caffold/releases/download/v#{version}/Caffold-Server-#{version}-macos-arm64.zip"
   name "Caffold Server"
